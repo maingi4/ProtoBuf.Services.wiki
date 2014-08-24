@@ -1,5 +1,3 @@
-# Usage Guide
-
 The code includes a sample project "ProtoBuf.Wcf.Sample" to demonstrate the sample usage. The test project is a sample client.
 
 ## Steps for servers:
