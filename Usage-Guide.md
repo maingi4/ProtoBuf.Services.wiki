@@ -32,4 +32,8 @@ The code includes a sample project "ProtoBuf.Wcf.Sample" to demonstrate the samp
     a) protobuf-net.dll<br/>
     b) ProtoBuf.Wcf.Channels.dll<br/>
 
-Presto, we are done, Make sure the proxy on the client side uses lists if your server uses lists and arrays if your server uses the same, this is currently a limitation. If generating a proxy through visual studio (service reference) then check the advanced button while adding the reference to choose what collections should use, arrays, lists etc.
+## Steps for clients:
+
+Follow the exact same steps as for the server, although the endpoint would be in the "clients" section rather than in the "service" section.
+
+Presto, we are done!
