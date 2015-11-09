@@ -12,10 +12,10 @@ The code includes a sample project "ProtoBuf.Wcf.Sample" to demonstrate the samp
 >  &lt;extensions&gt;<br/>
         &lt;bindingExtensions&gt;<br/>
             &lt;add name="protoBufBinding"<br/>
-               type="ProtoBuf.Wcf.Channels.Bindings.ProtoBufBindingCollectionElement, ProtoBuf.Wcf.Channels, Version=1.0.0.0, Culture=neutral" /&gt;<br/>
+               type="ProtoBuf.Services.Wcf.Bindings.ProtoBufBindingCollectionElement, ProtoBuf.Services.Wcf, Version=2.0.0.0, Culture=neutral" /&gt;<br/>
         &lt;/bindingExtensions&gt;<br/>
       &lt;behaviorExtensions&gt;<br/>
-        &lt;add name="protoBufFormatterBehaviour"<br/> type="ProtoBuf.Wcf.Channels.Bindings.ProtoBufBindingEndpointBehaviour, ProtoBuf.Wcf.Channels" /&gt;
+        &lt;add name="protoBufFormatterBehaviour"<br/> type="ProtoBuf.Services.Wcf.Bindings.ProtoBufBindingEndpointBehaviour, ProtoBuf.Services.Wcf" /&gt;
       &lt;/behaviorExtensions&gt;<br/>
     &lt;/extensions&gt;<br/>
 
@@ -28,9 +28,7 @@ The code includes a sample project "ProtoBuf.Wcf.Sample" to demonstrate the samp
         &lt;/binding&gt;<br/>
    &lt;/protoBufBinding&gt;<br/>
 
-4) Make sure the host wcf project has references to these libs:<br/>
-    a) protobuf-net.dll<br/>
-    b) ProtoBuf.Wcf.Channels.dll<br/>
+4) Make sure the host wcf project has references to the nuget package "ProtoBuf.Services.WCF" (https://www.nuget.org/packages/ProtoBuf.Services.WCF/)
 
 ## Steps for clients:
 
