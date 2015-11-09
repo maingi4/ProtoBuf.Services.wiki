@@ -38,6 +38,8 @@ Thats it for the server side of changes.
                                              `}`
                     `});`
 
+_Note that the "accept-encoding" header is optional, use as you would use it in any other cases, e.g. for small response packets gzip sometimes slows it further but for large response packets it will greatly benefit depending upon the latency between the client and the server._
+
 3) You can access the response headers after the above call if needed by:
 
 `var responseHeaders = client.ResponseHeaders;`
